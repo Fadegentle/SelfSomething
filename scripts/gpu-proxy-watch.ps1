@@ -1,4 +1,4 @@
-# gpu-proxy-watch.ps1 - GPUVM 内轮询宿主机代理(sing-box 172.24.144.1:20122), 同步 Windows 系统代理
+﻿# gpu-proxy-watch.ps1 - GPUVM 内轮询宿主机代理(sing-box 172.24.144.1:20122), 同步 Windows 系统代理
 #
 # 正确实现: 修改 HKCU\...\Internet Settings 注册表(ProxyEnable/ProxyServer) + InternetSetOption
 #           广播设置变更。不用环境变量(已启动的 GUI 进程不读环境块)。
