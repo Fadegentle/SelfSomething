@@ -1,4 +1,5 @@
 - [写在前面](#写在前面)
+- [华语开发者社区与黑客松](#华语开发者社区与黑客松)
 - [求职与外包渠道](#求职与外包渠道)
 - [安全审计竞赛与赏金](#安全审计竞赛与赏金)
 - [开发与安全学习资源](#开发与安全学习资源)
@@ -10,7 +11,7 @@
 
 # 写在前面
 
-给自己梳理的一份 Web3 / 区块链方向（偏非前端、硬核研发与安全）的资源清单，顺带把东八区远程偏好考虑进去。内容以渠道、竞赛平台、免费教程为主，都是可以直接打开官网用的，先存档在这里，后面边用边补充。
+给自己梳理的一份 Web3 / 区块链方向（偏非前端、硬核研发与安全）的资源清单，顺带把东八区远程偏好考虑进去。内容以华语社区、招聘渠道、竞赛平台、免费教程为主，都是可以直接打开官网用的，先存档在这里，后面边用边补充。
 
 **我的筛选标准**：
 - 不看学历、不以简历为第一门槛的优先（安全竞赛、赏金这类纯凭技术变现的）
@@ -19,16 +20,31 @@
 
 ---
 
+# 华语开发者社区与黑客松
+
+转型期混社区攒作品、找组队、拿 Grant，优先泡这几个：
+
+| 平台 | 网址 | 定位 |
+| --- | --- | --- |
+| **DoraHacks** | https://dorahacks.io | 起源国内的全球黑客松与 BUIDL 资助平台，常年办各大公链线上黑客松和 Grant，中文生态活跃，适合刷实战作品和拿赛道奖 |
+| **OpenBuild** | https://openbuild.xyz | 华语 Web3 开源社区，侧重帮 Web2 开发者转型，提供免费训练营、线上黑客松、技术悬赏和合作团队内推 |
+| **登链社区** | https://learnblockchain.cn | 国内老牌区块链技术问答与教程社区，大量中文 Solidity / Rust / 底层原理资料，也有悬赏、组队和研发岗位信息 |
+| **电鸭社区** | https://eleduck.com | 老牌远程工作社区，纯中文环境，常有出海团队发兼职外包、短期合约、全职远程后端 |
+| **LXDAO** | https://lxdao.io | 华语 Web3 开源与公共物品开发者 DAO，聚焦开源工具研发、技术布道、黑客松组队和贡献激励 |
+| **Rebase 社区** | https://rebase.network | 中文开发者技术与 Web3 开源交流社区，常办线上/线下技术分享与黑客松协作 |
+
+---
+
 # 求职与外包渠道
 
 | 平台 | 网址 | 特点 | 东八区远程适配 |
 | --- | --- | --- | --- |
-| **DeJob** | https://dejob.top | Web3 垂直招聘与众包，亚太 / 中文团队密集，覆盖合约开发、链下后端、安全及任务众包 | 高（主力就是亚太团队，可直接筛 Remote） |
-| **Sailonchain** | https://sailonchain.com | 加密行业招聘板，技术栈标签细（Solidity / DeFi / Rust），偏协议层与核心工程岗 | 高（有 `Remote APAC` 分类可过滤） |
+| **DeJob** | https://dejob.top | 面向亚太与华语市场的 Web3 招聘及任务众包，交易所、钱包、出海团队岗位较多 | 高（主力就是亚太团队，可直接筛 Remote） |
+| **Sailonchain** | https://sailonchain.com | 加密行业招聘板，技术栈细分清晰（Solidity / DeFi / Rust），偏协议层与核心工程岗 | 高（有 `Remote APAC` 分类可过滤） |
 | **Web3.career** | https://web3.career | 体量较大的 Web3 招聘站，含智能合约、基础设施（Go/Rust）、钱包架构，多数标年薪区间 | 中高（需手动勾 Remote + 搜 Asia/APAC） |
-| **Remote3** | https://remote3.co | 只收录全远程（Fully Remote）的 Web3 职位，DeFi / 公链研发岗占比高 | 中高（全球远程为主，按时区过滤） |
-| **Foresight News 招聘** | https://foresightnews.pro/job | 华语 Web3 媒体招聘频道，聚合新加坡、香港背景项目方直招 | 高（可筛中文招聘 + 远程） |
-| **电鸭社区** | https://eleduck.com | 老牌远程工作社区，常有出海团队发兼职外包、短期合约、全职远程后端 | 高（纯中文环境，适合过渡期找外包） |
+| **Remote3** | https://remote3.co | 只收录全远程（Fully Remote）的 Web3 职位，DeFi / 公链研发岗占比高 | 中高（全球远程为主，按 Asia 时区过滤） |
+| **Foresight News 招聘** | https://foresightnews.pro/job | 华语加密媒体招聘频道，聚合新加坡、香港背景项目方及出海团队远程岗位 | 高（可筛中文招聘 + 远程） |
+| **HackQuest** | https://www.hackquest.io | 总部新加坡的 Web3 开发者教育与黑客松平台，提供免费公链课程、链上认证及亚太区黑客松/共学营 | 高（亚太区为主，中文友好） |
 
 ---
 
@@ -86,8 +102,9 @@
 
 1. 先刷 **updraft.cyfrin.io** 的 Solidity + Foundry，代码同步推到自己的 GitHub；
 2. 克隆 **damn-vulnerable-defi**，本地通关前 10 关，把解题思路写成技术笔记；
-3. 注册 **codehawks** 或 **sherlock** 打一次公开审计赛，攒实战记录；
-4. 带着仓库链接去 **dejob.top** 和 **sailonchain.com**（选 Remote APAC）投智能合约 / 区块链后端岗。
+3. 在 **DoraHacks** / **OpenBuild** 混几场黑客松攒实战作品和 Grant 记录；
+4. 注册 **codehawks** 或 **sherlock** 打一次公开审计赛，攒实战记录；
+5. 带着仓库链接去 **dejob.top** 和 **sailonchain.com**（选 Remote APAC）投智能合约 / 区块链后端岗。
 
 ---
 
